@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+.venv/
+backend/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Downloaded videos and extracted audio
+backend/downloads/
+backend/audio/
+backend/dubbed/
+
+# Environment variables and secrets
+.env
