@@ -39,11 +39,13 @@ def extract_audio(video_path):
     try:
 
         subprocess.run(
-            command,
-            check=True,
-            capture_output=True,
-            text=True
-        )
+        command,
+        check=True,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace"
+    )
 
         if audio_path.exists():
             return audio_path
