@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voxlingo - AI Video Dubbing</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Voxlingo</h1>
+        <p>AI-Powered Video Dubbing</p>
+    </header>
+
+    <main>
+
+        <section class="dubbing-section">
+
+            <h2>Dub Your Video</h2>
+
+            <label for="videoUrl">Video URL</label>
+            <input
+                type="url"
+                id="videoUrl"
+                placeholder="Paste your video URL here"
+                required
+            >
+
+            <label for="targetLanguage">Select Target Language</label>
+            <select id="targetLanguage">
+                <option value="">Choose a language</option>
+                <option value="Telugu">Telugu</option>
+                <option value="Hindi">Hindi</option>
+                <option value="Tamil">Tamil</option>
+                <option value="English">English</option>
+                <option value="Kannada">Kannada</option>
+                <option value="Malayalam">Malayalam</option>
+            </select>
+
+            <button id="dubButton">Dub Video</button>
+
+            <p id="statusMessage">Your video is waiting to be dubbed.</p>
+
+        </section>
+
+
+        <section class="video-section">
+
+            <h2>Your Videos</h2>
+
+            <div class="video-container">
+
+                <div class="video-box">
+                    <h3>Original Video</h3>
+                    <video id="originalVideo" controls></video>
+                </div>
+
+                <div class="video-box">
+                    <h3>Dubbed Video</h3>
+                    <video id="dubbedVideo" controls></video>
+                </div>
+
+            </div>
+
+            <a id="downloadButton" href="#" download hidden>
+                Download Dubbed Video
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

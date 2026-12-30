@@ -1,0 +1,140 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #252b48;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+/* Dubbing section */
+.dubbing-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #252b48;
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Dub button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background-color: #5146d8;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #4035b8;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* Status message */
+#statusMessage {
+    margin-top: 15px;
+    text-align: center;
+    color: #555;
+}
+
+/* Video section */
+.video-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.video-container {
+    display: flex;
+    gap: 20px;
+}
+
+.video-box {
+    flex: 1;
+    min-width: 0;
+}
+
+.video-box h3 {
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 8px;
+    background-color: black;
+}
+
+/* Download button */
+#downloadButton {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 12px 20px;
+    background-color: #16834a;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 650px) {
+    .video-container {
+        flex-direction: column;
+    }
+}
